@@ -1,293 +1,75 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en-IN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kidney Health Education Hub | Dr. Vignesh Subramani</title>
-    <meta name="description"
-        content="Expert patient education on kidney disease, prevention, diet, dialysis and transplant. Evidence-based guides from Consultant Nephrologist Dr. Vignesh Subramani.">
-    <link rel="canonical" href="https://nephrofoundation.com/education.html">
-    <link rel="icon" href="nephro-logo.ico" type="image/x-icon">
-    <!-- Premium Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-        rel="stylesheet">
-    <!-- Main Stylesheet -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kidney Health Guides | Nephrofoundation</title>
+    <meta name="description" content="Patient guides on kidney tests, chronic kidney disease, diabetes, diet, dialysis, and transplant.">
+    <link rel="canonical" href="https://www.nephrofoundation.com/education">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kidney Health Guides | Nephrofoundation">
+    <meta property="og:description" content="Patient guides on kidney tests, chronic kidney disease, diabetes, diet, dialysis, and transplant.">
+    <meta property="og:url" content="https://www.nephrofoundation.com/education">
+    <link rel="icon" href="nephro-logo.ico">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
 </head>
-
 <body>
-
-
-    <header id="header">
-        <nav class="container" aria-label="Main navigation">
-            <a href="Index.html" class="logo">
-                Dr. Vignesh Subramani
-                <span>Nephrology & Transplantation</span>
-            </a>
-            <button class="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
-                <svg viewBox="0 0 24 24" width="28" height="28" stroke="currentColor" stroke-width="2" fill="none"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
-            </button>
-            <ul class="nav-links">
-                <li><a href="Index.html#about">About</a></li>
-                <li><a href="Index.html#expertise">Expertise</a></li>
-                <li><a href="Index.html#services">Services</a></li>
-                <li><a href="education.html" class="active">Education</a></li>
-                <li><a href="Index.html#contact">Contact</a></li>
-                <li><a href="Index.html#contact" class="btn-nav">Book Appointment</a></li>
-            </ul>
-        </nav>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap header-inner">
+            <a class="brand" href="Index.html"><img src="nephro-logo.ico" alt="" width="34" height="34"> Nephrofoundation</a>
+            <nav class="site-nav" aria-label="Main">
+                <a href="Index.html#services">Services</a>
+                <a href="education.html" aria-current="page">Kidney guides</a>
+                <a class="button" href="Index.html#contact">Book a visit</a>
+            </nav>
+        </div>
     </header>
-
-    <main id="main-content">
-        <section class="edu-hero">
-            <div class="container">
-                <h1 style="margin-bottom:0.5rem">Patient Education Hub</h1>
-                <p style="max-width:600px;margin:0 auto;color:var(--text-muted)">Empowering you with knowledge. Simple,
-                    medical-grade information to help you understand your kidneys and make informed health decisions.
-                </p>
+    <main id="main">
+        <header class="page-head">
+            <div class="wrap">
+                <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="Index.html">Home</a></nav>
+                <h1>Kidney health guides</h1>
+                <p class="lead">Understand your test results, prepare for a visit, or read about treatment options with your family.</p>
             </div>
-        </section>
-
-        <div class="container">
-            <section class="hub-section" style="padding-top:2rem;">
-                <div class="edu-grid">
-                    <!-- Understanding CKD -->
-                    <article class="feature-card">
-                        <div class="card-thumb">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
-                        </div>
-                        <div class="article-content">
-                            <span class="article-tag">Disease Management</span>
-                            <h2 class="article-title">Understanding Chronic Kidney Disease</h2>
-                            <p class="article-excerpt">A complete guide to the 5 stages of CKD, symptoms to watch for, and how early detection protects your kidneys.</p>
-                            <a href="articles/ckd-guide.html" class="btn-text">Learn More &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- Hypertension -->
-                    <article class="feature-card">
-                        <div class="card-thumb">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 12h4l2 5 4-12 2 7h6"/></svg>
-                        </div>
-                        <div class="article-content">
-                            <span class="article-tag">Disease Management</span>
-                            <h2 class="article-title">High Blood Pressure & Your Kidneys</h2>
-                            <p class="article-excerpt">Hypertension is both a cause and a consequence of kidney disease. Learn how to break the cycle and protect renal function.</p>
-                            <a href="articles/hypertension.html" class="btn-text">Read Guide &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- Diabetes -->
-                    <article class="feature-card">
-                        <div class="card-thumb">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>
-                        </div>
-                        <div class="article-content">
-                            <span class="article-tag">Disease Management</span>
-                            <h2 class="article-title">Diabetes & Kidney Disease</h2>
-                            <p class="article-excerpt">Diabetes is the leading cause of kidney failure worldwide. Understand diabetic nephropathy and how to slow it down.</p>
-                            <a href="articles/diabetes.html" class="btn-text">Read Guide &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- Kidney tests -->
-                    <article class="feature-card">
-                        <div class="card-thumb">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3h6v4l4 12a2 2 0 0 1-2 3H7a2 2 0 0 1-2-3L9 7z"/><path d="M9 3h6"/></svg>
-                        </div>
-                        <div class="article-content">
-                            <span class="article-tag">Diagnostics</span>
-                            <h2 class="article-title">Understanding Your Kidney Tests</h2>
-                            <p class="article-excerpt">What do eGFR, creatinine and ACR actually mean? Decode your blood and urine reports with confidence.</p>
-                            <a href="articles/kidney-tests.html" class="btn-text">Read Guide &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- AKI -->
-                    <article class="feature-card">
-                        <div class="card-thumb">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 21h20L12 2z"/><path d="M12 9v5"/><path d="M12 17h.01"/></svg>
-                        </div>
-                        <div class="article-content">
-                            <span class="article-tag">Disease Management</span>
-                            <h2 class="article-title">Acute Kidney Injury (AKI)</h2>
-                            <p class="article-excerpt">A sudden drop in kidney function can be reversible if caught early. Learn the causes, warning signs and recovery.</p>
-                            <a href="articles/acute-kidney-injury.html" class="btn-text">Read Guide &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- Prevention -->
-                    <article class="feature-card">
-                        <div class="card-thumb">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-                        </div>
-                        <div class="article-content">
-                            <span class="article-tag">Prevention</span>
-                            <h2 class="article-title">10 Habits That Harm Your Kidneys</h2>
-                            <p class="article-excerpt">Simple lifestyle changes can stop kidney damage before it starts. Learn which daily habits may be silently hurting you.</p>
-                            <a href="articles/prevention.html" class="btn-text">Read Guide &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- Kidney stones -->
-                    <article class="feature-card">
-                        <div class="card-thumb">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 12a6 5 0 0 1 6-5 5 4 0 0 1 5 4 4 4 0 0 1-4 4H9a3 3 0 0 1-3-3z"/></svg>
-                        </div>
-                        <div class="article-content">
-                            <span class="article-tag">Prevention</span>
-                            <h2 class="article-title">Kidney Stones: Causes & Prevention</h2>
-                            <p class="article-excerpt">Why stones form, how to recognise an attack, and the diet and hydration habits that stop them coming back.</p>
-                            <a href="articles/kidney-stones.html" class="btn-text">Read Guide &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- Renal diet -->
-                    <article class="feature-card">
-                        <div class="card-thumb">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2z"/><path d="M12 6v6l4 2"/></svg>
-                        </div>
-                        <div class="article-content">
-                            <span class="article-tag">Diet & Lifestyle</span>
-                            <h2 class="article-title">The Renal Diet: Simplified</h2>
-                            <p class="article-excerpt">Confused about potassium, phosphorus and protein? We break the kidney-friendly diet into easy-to-follow rules.</p>
-                            <a href="articles/diet-nutrition.html" class="btn-text">View Diet Tips &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- Procedures -->
-                    <article class="feature-card">
-                        <div class="card-thumb">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                        </div>
-                        <div class="article-content">
-                            <span class="article-tag">Treatments</span>
-                            <h2 class="article-title">Procedures & Treatments Explained</h2>
-                            <p class="article-excerpt">What to expect during a renal biopsy, permcath insertion, dialysis, or transplant surgery.</p>
-                            <a href="articles/procedures.html" class="btn-text">Read Guide &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- Dialysis life -->
-                    <article class="feature-card">
-                        <div class="card-thumb">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v12H4z"/><path d="M8 20h8M12 16v4M8 8h4"/></svg>
-                        </div>
-                        <div class="article-content">
-                            <span class="article-tag">Treatments</span>
-                            <h2 class="article-title">Living Well on Dialysis</h2>
-                            <p class="article-excerpt">Hemodialysis vs peritoneal dialysis, what a session feels like, diet, travel and staying active on treatment.</p>
-                            <a href="articles/dialysis-life.html" class="btn-text">Read Guide &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- Transplant -->
-                    <article class="feature-card">
-                        <div class="card-thumb">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-                        </div>
-                        <div class="article-content">
-                            <span class="article-tag">Treatments</span>
-                            <h2 class="article-title">Kidney Transplant: A Complete Guide</h2>
-                            <p class="article-excerpt">From evaluation and finding a donor to surgery and lifelong care — everything you need to know about transplantation.</p>
-                            <a href="articles/transplant-guide.html" class="btn-text">Read Guide &rarr;</a>
-                        </div>
-                    </article>
+        </header>
+        <div class="wrap section">
+            <section class="panel featured">
+                <div><h2>My creatinine is high. What should I do?</h2><p>Understand your result and find out when to seek urgent care.</p></div>
+                <div class="actions">
+                    <a class="button" href="articles/high-creatinine.html#english">Read in English</a>
+                    <a class="button button-outline" href="articles/high-creatinine.html#tamil" lang="ta">தமிழில் படிக்க</a>
                 </div>
             </section>
-
-            <!-- External Resources Section -->
-            <section class="hub-section">
-                <h2>Trusted External Resources</h2>
-                <p class="sub">Independent, non-commercial organisations we recommend for further reading.</p>
-                <div class="resource-grid">
-                    <a href="https://www.kidney.org/" target="_blank" rel="noopener noreferrer" class="resource-card">
-                        <div class="resource-badge">NKF</div>
-                        <div>
-                            <h4>National Kidney Foundation</h4>
-                            <p>Patient guides &amp; support</p>
-                        </div>
-                    </a>
-                    <a href="https://kdigo.org/guidelines/" target="_blank" rel="noopener noreferrer" class="resource-card">
-                        <div class="resource-badge">KDIGO</div>
-                        <div>
-                            <h4>Global Guidelines</h4>
-                            <p>Evidence-based care</p>
-                        </div>
-                    </a>
-                    <a href="https://www.niddk.nih.gov/health-information/kidney-disease" target="_blank" rel="noopener noreferrer" class="resource-card">
-                        <div class="resource-badge">NIH</div>
-                        <div>
-                            <h4>NIDDK (US NIH)</h4>
-                            <p>Research-backed information</p>
-                        </div>
-                    </a>
-                    <a href="https://kidneyeducation.com/" target="_blank" rel="noopener noreferrer" class="resource-card">
-                        <div class="resource-badge">KE</div>
-                        <div>
-                            <h4>Kidney Education</h4>
-                            <p>Multi-language resources</p>
-                        </div>
-                    </a>
-                </div>
-            </section>
-
-            <section class="hub-section" style="text-align:center;">
-                <h2>Have specific questions?</h2>
-                <p class="sub">Every patient is unique. Schedule a consultation for personalised advice.</p>
-                <a href="Index.html#contact" class="btn btn-primary">Book Consultation</a>
-            </section>
+            <section class="library-group"><h2>Kidney tests and common conditions</h2><div class="grid">
+                <div class="card"><h3><a href="articles/kidney-tests.html">Understanding your kidney tests</a></h3><p>Learn what serum creatinine, eGFR, and urine ACR measure and why earlier test results matter.</p></div>
+                <div class="card"><h3><a href="articles/ckd-guide.html">Understanding chronic kidney disease</a></h3><p>What chronic kidney disease means, how it is staged, and what can help protect your kidneys.</p></div>
+                <div class="card"><h3><a href="articles/diabetes.html">Diabetes and kidney disease</a></h3><p>When to get kidney screening if you have diabetes and which blood and urine tests to ask about.</p></div>
+                <div class="card"><h3><a href="articles/hypertension.html">High blood pressure and your kidneys</a></h3><p>How blood pressure and kidney disease affect each other, and how to make your home readings useful.</p></div>
+                <div class="card"><h3><a href="articles/acute-kidney-injury.html">Acute kidney injury</a></h3><p>Learn about a sudden decline in kidney function, signs that need urgent care, and follow-up after discharge.</p></div>
+                <div class="card"><h3><a href="articles/kidney-stones.html">Kidney stones</a></h3><p>Recognise symptoms that need urgent care and learn how prevention can be tailored to your stone type.</p></div>
+            </div></section>
+            <section class="library-group"><h2>Everyday kidney care</h2><div class="grid">
+                <div class="card"><h3><a href="articles/diet-nutrition.html">Food and kidney disease</a></h3><p>Understand how advice on salt, potassium, phosphorus, protein, and fluids depends on your kidney tests and treatment.</p></div>
+                <div class="card"><h3><a href="articles/prevention.html">Protecting your kidneys</a></h3><p>Find out who should ask about kidney screening and which everyday habits can help protect kidney health.</p></div>
+            </div></section>
+            <section class="library-group"><h2>Dialysis, procedures and transplant</h2><div class="grid">
+                <div class="card"><h3><a href="articles/dialysis-life.html">Living with dialysis</a></h3><p>Learn about dialysis options, how treatment decisions are made, and when to contact your dialysis team.</p></div>
+                <div class="card"><h3><a href="articles/procedures.html">Kidney procedures explained</a></h3><p>What to ask about kidney biopsy, dialysis access, and procedure follow-up.</p></div>
+                <div class="card"><h3><a href="articles/transplant-guide.html">Planning for a kidney transplant</a></h3><p>How transplant assessment, donor evaluation, and follow-up work, with a link to India’s national transplant authority.</p></div>
+            </div></section>
         </div>
     </main>
-
-    <footer>
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <span class="brand-name">Dr. Vignesh Subramani</span>
-                    <p>Consultant Nephrologist & Transplant Physician. Compassionate, evidence-based kidney care in Dharmapuri, Tamil Nadu.</p>
-                    <p style="font-size:0.8rem;">Reg. No. 124803 &mdash; Tamil Nadu Medical Council</p>
-                </div>
-                <div class="footer-col">
-                    <h4>Explore</h4>
-                    <ul>
-                        <li><a href="Index.html#about">About</a></li>
-                        <li><a href="Index.html#expertise">Expertise</a></li>
-                        <li><a href="Index.html#services">Services</a></li>
-                        <li><a href="Index.html#contact">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Education</h4>
-                    <ul>
-                        <li><a href="education.html">Patient Hub</a></li>
-                        <li><a href="articles/ckd-guide.html">Understanding CKD</a></li>
-                        <li><a href="articles/diet-nutrition.html">Renal Diet</a></li>
-                        <li><a href="articles/procedures.html">Procedures</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4>Contact</h4>
-                    <ul>
-                        <li><a href="tel:+914348219820">04348 219820</a></li>
-                        <li><a href="tel:+919500848820">+91 95008 48820</a></li>
-                        <li><a href="mailto:drvigneshsnephro@gmail.com">drvigneshsnephro@gmail.com</a></li>
-                        <li>Baisuhalli, Dharmapuri &ndash; 635205</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; <span data-year>2026</span> Dr. Vignesh Subramani. All rights reserved.</p>
-                <p style="color: var(--secondary); font-size: 0.8rem; max-width: 420px;">For educational purposes only &mdash; not a substitute for professional medical advice, diagnosis, or treatment.</p>
-            </div>
+    <footer class="site-footer">
+        <div class="wrap footer-inner">
+            <div><strong>Dr. Vignesh Subramani</strong><p>Consultant Nephrologist · Dharmapuri, Tamil Nadu</p></div>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="education.html">Kidney guides</a>
+                <a href="Index.html#contact">Appointments</a>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Vijay+Super+Speciality+Hospital+%26+Cancer+Centre%2C+Baisuhalli%2C+Dharmapuri">Directions</a>
+            </nav>
         </div>
     </footer>
-
-    <script src="js/main.js" defer></script>
 </body>
-
 </html>

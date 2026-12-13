@@ -1,135 +1,22 @@
+# Nephrofoundation
 
-# Dr. Vignesh Subramani - Nephrofoundation Website
+Patient-facing nephrology practice website for Dr. Vignesh Subramani in Dharmapuri, Tamil Nadu. The site uses static HTML, shared CSS, and a small JavaScript file for the existing analytics integration.
 
-A professional medical website for Dr. Vignesh Subramani, an expert nephrologist at Vijay Superspeciality Hospital, Tamil Nadu.
+## Preview locally
 
-## About
+Start a static server from the repository root:
 
-This website serves as the digital presence for Dr. Vignesh Subramani's nephrology practice, providing patients and visitors with:
-
-- **Professional Information**: Detailed qualifications and medical credentials
-- **Services Overview**: Comprehensive kidney care services offered
-- **Medical Expertise**: Specialized conditions and treatments
-- **Contact Information**: Easy ways to reach out for consultations
-
-## Features
-
-### 🎨 Design & User Experience
-- **Responsive Design**: Optimized for all devices (desktop, tablet, mobile)
-- **Modern UI**: Clean, professional medical website design
-- **Smooth Animations**: Subtle entrance animations and hover effects
-- **Accessibility**: WCAG compliant with proper semantic HTML and ARIA labels
-
-### 🔍 SEO Optimized
-- **Meta Tags**: Comprehensive meta tags for search engines
-- **Schema Markup**: Structured data for better search visibility
-- **Local SEO**: Geo-targeted content for Tamil Nadu region
-- **Open Graph**: Social media sharing optimization
-
-### ⚡ Performance
-- **Fast Loading**: Optimized CSS and minimal JavaScript
-- **Image Optimization**: Lazy loading and proper alt tags
-- **Smooth Scrolling**: Enhanced user navigation experience
-
-### 📱 Mobile First
-- **Mobile Menu**: Hamburger navigation for smaller screens
-- **Touch Friendly**: Optimized button sizes and spacing
-- **Responsive Grid**: Adaptive layout for all screen sizes
-
-## Technical Stack
-
-- **HTML5**: Semantic markup with accessibility features
-- **CSS3**: Modern styling with Flexbox and Grid
-- **Vanilla JavaScript**: Lightweight interactions and animations
-- **Schema.org**: Structured data markup for SEO
-
-## File Structure
-
-```
-nephrofoundation/
-├── Index.html          # Main website file
-├── images/
-│   └── doctor-image.png # Doctor's professional photo
-├── robots.txt          # Search engine crawler instructions
-├── sitemap.xml         # Site structure for search engines
-└── README.md           # Project documentation
+```sh
+python3 -m http.server 8000
 ```
 
-## SEO Features
+Open [http://localhost:8000/Index.html](http://localhost:8000/Index.html). The capitalised filename preserves the existing project entry point.
 
-### Local Search Optimization
-- Geo-tagged content for Tamil Nadu region
-- Local business schema markup
-- Hospital and location information
+## Edit content
 
-### Medical Professional SEO
-- Medical specialty markup
-- Professional credentials highlighting
-- Service-specific content optimization
+- `Index.html` contains the practice profile, services, and appointment details.
+- `education.html` lists the patient guides in `articles/`.
+- `articles/high-creatinine.html` contains the English and Tamil guides. Keep both versions in sync when changing clinical advice.
+- `sitemap.xml` lists the site's canonical URLs. Add a URL here and to the education index when you add a public article.
 
-### Technical SEO
-- Clean URL structure
-- Proper heading hierarchy (H1-H3)
-- Meta descriptions and title optimization
-- Canonical URL specification
-
-## Accessibility Features
-
-- **ARIA Labels**: Screen reader support
-- **Keyboard Navigation**: Full keyboard accessibility
-- **Skip Links**: Quick navigation for assistive technologies
-- **Focus Indicators**: Clear focus states for all interactive elements
-- **Reduced Motion**: Respects user's motion preferences
-
-## Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers (iOS Safari, Chrome Mobile)
-
-## Contact Information
-
-**Dr. Vignesh Subramani**
-- **Email**: drvigneshsnephro@gmail.com
-- **Specialty**: Nephrology
-- **Location**: Vijay Superspeciality Hospital, Dharmapuri, Tamil Nadu
-- **Qualifications**: MBBS, MD General Medicine, DM Nephrology (PGIMER Chandigarh)
-
-## Medical Services
-
-### Specialized Care
-- Comprehensive Kidney Care
-- Renal Biopsy Procedures
-- Dialysis Access Management
-- Kidney Transplant Care
-- Chronic Disease Management
-
-### Conditions Treated
-- Chronic Kidney Disease
-- Acute Kidney Injury
-- Diabetic Nephropathy
-- Hypertensive Kidney Disease
-- Glomerulonephritis
-- And many more kidney-related conditions
-
-## Website Goals
-
-1. **Patient Education**: Provide comprehensive information about kidney health
-2. **Professional Presence**: Establish credibility and trust
-3. **Accessibility**: Ensure information is accessible to all patients
-4. **Contact Facilitation**: Make it easy for patients to reach out
-5. **SEO Performance**: Rank well for nephrology-related searches in Tamil Nadu
-
-## Updates & Maintenance
-
-This website is regularly updated to ensure:
-- Current medical information
-- Optimal performance
-- Security best practices
-- SEO effectiveness
-
----
-
-*Website designed to serve patients across Tamil Nadu and beyond with compassionate, comprehensive kidney care.*
+Confirm OPD hours, contact routes, credentials, and procedure availability with the practice before updating them. Add a visible review date to a medical guide after clinician review.
