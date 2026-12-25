@@ -13,3 +13,12 @@
     gtag('config', measurementId);
     document.head.appendChild(script);
 })();
+
+document.querySelectorAll('[data-print]').forEach((button) => {
+    button.addEventListener('click', () => window.print());
+});
+
+// Open the common questions so that they appear on paper.
+window.addEventListener('beforeprint', () => {
+    document.querySelectorAll('details').forEach((item) => { item.open = true; });
+});
